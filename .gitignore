@@ -39,3 +39,7 @@ conversion/
 gguf-py/
 convert_hf_to_gguf.py
 stageb_merged/
+# Training scratch (checkpoints, merged models, local adapters)
+ablation_out/
+sirius_merged_ablation/
+sirius_lora_adapter_ablation/

@@ -1,0 +1,9 @@
+{
+  "variant": "R1",
+  "data": "data/ablation/R1_reason_first.jsonl",
+  "data_sha256": "5fd4fab59b3b34ee2c5ee19a48f457daaf9e425522d1b8e1e7d9a0083611e6e6",
+  "git_commit": "e6590cf999d879442372c05281514516be6aed2e",
+  "trainer_sha256": "6d0e16b39804f58101a9d100654a3de2eefb612038264b1c3684f045339b7466",
+  "grader_sha256": "02D9B4C99FB058A02584A45A2219A9182EC153B8CFA7D795798FE0C05162CA97",
+  "command": "python scripts/07_train_colab.py --pass-name ablation --train data/ablation/R1_reason_first.jsonl --dev data/sirius_dev.jsonl --skip-install-check"
+}
