@@ -1,0 +1,9 @@
+{
+  "variant": "R2",
+  "data": "data/ablation/R2_mixed.jsonl",
+  "data_sha256": "8c8eb62987f42ef4dce9f67c54f312ca100244db8ba8e93b6631d0c84ac1c9b3",
+  "git_commit": "5d214028328726454e7afa77dd7970a99deb94d2",
+  "trainer_sha256": "6d0e16b39804f58101a9d100654a3de2eefb612038264b1c3684f045339b7466",
+  "grader_sha256": "02D9B4C99FB058A02584A45A2219A9182EC153B8CFA7D795798FE0C05162CA97",
+  "command": "python scripts/07_train_colab.py --pass-name ablation --train data/ablation/R2_mixed.jsonl --dev data/sirius_dev.jsonl --skip-install-check"
+}
