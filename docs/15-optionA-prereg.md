@@ -77,14 +77,13 @@ per-device batch 4. The new `ablation` pass config is byte-identical to pass5 ex
 `per_device_train_batch_size=1, gradient_accumulation_steps=16` — **effective batch remains
 16**. Identical across R0–R3, so ceteris paribus is preserved. No learning-rate or data change.
 
-**Hardware amendment (final, 2026-11-28, before any successful ablation run):** the local
-GTX 1650 Ti 4 GB lost its driver mid-run and is unusable. Training therefore returns to the
-original **Kaggle T4 x2 bf16**, the same accelerator class as Pass 5. Because hardware is
-again matched, **R0 reverts to the original control definition: reuse the shipped Pass 5
-adapter** (data SHA256 byte-identical, verified in `data/ablation/manifest.json`). R1–R3 are
-trained on T4 with the frozen recipe. Each variant cell pushes its adapter to a GitHub
-artifact branch immediately, so a recycled session cannot lose a completed run. No
-hyperparameter or data change; no ablation result had been seen when this was frozen.
+**Hardware amendment (final, 2026-11-28, before any ablation result):** Kaggle GPU sessions
+recycled repeatedly mid-run (R1 completed all 460 steps twice but was lost during PPL
+measurement/persistence). Training therefore runs on the **local GTX 1650 Ti 4 GB, bf16,
+memory-matched config (batch 1 / accum 16, effective batch 16)** — identical hardware for
+R1–R3. R0 remains the shipped Pass 5 adapter (T4) and is therefore an **external reference,
+not a hardware-matched control**; the primary H1 comparison is among R1–R3, which are fully
+matched. No hyperparameter or data change; no ablation result had been seen when frozen.
 
 A run that fails the PPL gate is documented and quarantined — no hyperparameter retweak.
 
