@@ -34,9 +34,15 @@ def main():
         sh(f'python scripts/10_remerge_scaled.py --adapter "{adapter}" '
            f'--scale {args.scale} --out "{merged}"')
     mf = os.path.join(ROOT, "artifacts", "ablation", f"Modelfile.{v}")
-    q6 = os.path.join(merged, "model.safetensors")
+    f16 = os.path.join(ROOT, "artifacts", "ablation", f"{v}.f16.gguf")
+    q6 = os.path.join(ROOT, "artifacts", "ablation", f"{v}_Q6_K.gguf")
+    quant = os.path.join(ROOT, ".tools", "llama-cpu", "llama-quantize.exe")
+    if not os.path.isfile(f16):
+        sh(f'python convert_hf_to_gguf.py "{merged}" --outfile "{f16}" --outtype f16')
+    if not os.path.isfile(q6):
+        sh(f'"{quant}" "{f16}" "{q6}" Q6_K')
     with open(mf, "w", encoding="utf-8") as f:
-        f.write(f"FROM {merged}\n\nPARAMETER temperature 0.2\n"
+        f.write(f"FROM {q6}\n\nPARAMETER temperature 0.2\n"
                 "PARAMETER num_predict 240\n"
                 "SYSTEM You are a security auditor assistant. Answer concisely, "
                 "technically, and name the exact issue.\n")
