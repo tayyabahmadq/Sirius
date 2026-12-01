@@ -2,7 +2,7 @@
   "variant": "R3",
   "data": "data/ablation/R3_random_neg.jsonl",
   "data_sha256": "c99420f7f7a79f78bf96127293a0d773b7532dea8c20d336bd22c0e59104ee9d",
-  "git_commit": "6f6d059dce4cbe0066522bac0b0e353d5b3bd8ec",
+  "git_commit": "890d2cf01f04ad1d6ca55cb756aeed693a3e916b",
   "trainer_sha256": "6d0e16b39804f58101a9d100654a3de2eefb612038264b1c3684f045339b7466",
   "grader_sha256": "02D9B4C99FB058A02584A45A2219A9182EC153B8CFA7D795798FE0C05162CA97",
   "command": "python scripts/07_train_colab.py --pass-name ablation --train data/ablation/R3_random_neg.jsonl --dev data/sirius_dev.jsonl --skip-install-check"
