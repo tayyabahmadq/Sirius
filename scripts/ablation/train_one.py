@@ -26,8 +26,8 @@ def main():
     sh(f"rm -rf {root} && git clone -q {REPO} {root}")
     sh(f"cd {root} && python scripts/ablation/train_variant.py {v}")
     sh(f"cd {root} && mkdir -p artifacts/ablation && "
-       f"cp -r sirius_lora_adapter_pass5 artifacts/ablation/{v}_adapter && "
-       f"cp sirius_train_log_pass5.json artifacts/ablation/{v}_train_log.json && "
+       f"cp -r sirius_lora_adapter_ablation artifacts/ablation/{v}_adapter && "
+       f"cp sirius_train_log_ablation.json artifacts/ablation/{v}_train_log.json && "
        f"git checkout -q -b ablation-{v} && git add -f artifacts/ablation/{v}_adapter && "
        f"git add -A && git -c user.email=opt@kaggle.local -c user.name=OptionA "
        f"commit -q -m '{v} adapter + config' && "
