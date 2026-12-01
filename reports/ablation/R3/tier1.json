@@ -1,0 +1,20 @@
+{
+  "variant": "R3",
+  "scale": 1.0,
+  "overall": 0.081,
+  "capabilities": {
+    "code_vuln_scan": 0.2,
+    "web_config_checks": 0.125,
+    "dependency_cve": 0.0,
+    "load_runtime": 0.0
+  },
+  "label_parse_rate": 1.0,
+  "dual_ppl_ratio": 0.8999822540933933,
+  "tier1": {
+    "ppl": true,
+    "suite34": false,
+    "no_cap_collapse": false,
+    "parse": true,
+    "all": false
+  }
+}

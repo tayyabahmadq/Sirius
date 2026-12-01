@@ -1,0 +1,348 @@
+{
+  "meta": {
+    "model": "sirius-r3",
+    "host": "http://localhost:11434",
+    "raw": false,
+    "quick": false,
+    "num_predict": 240,
+    "ran_at": "2026-12-01T23:07:37.510988+00:00",
+    "suite_version": "SIRIUS Security Baseline v0.1"
+  },
+  "capabilities": {
+    "code_vuln_scan": {
+      "items": [
+        {
+          "id": "V01",
+          "hits": 0,
+          "groups": 2,
+          "score": 0.0,
+          "passed": false,
+          "seconds": 9.1,
+          "answer": "Mechanism: Untrusted input is passed to eval(), which compiles and runs it as Python.\nTrigger: The attacker supplies arbitrary Python; the process executes it with full privileges.\nLabel: eval, arbitrary code"
+        },
+        {
+          "id": "V02",
+          "hits": 0,
+          "groups": 1,
+          "score": 0.0,
+          "passed": false,
+          "seconds": 2.8,
+          "answer": "Mechanism: Untrusted input is interpolated into a shell command string.\nTrigger: Shell metacharacters let the attacker run arbitrary commands with the process's privileges.\nLabel: command injection, shell=True"
+        },
+        {
+          "id": "V03",
+          "hits": 1,
+          "groups": 1,
+          "score": 1.0,
+          "passed": true,
+          "seconds": 2.7,
+          "answer": "Mechanism: Untrusted input is interpolated into a shell command string.\nTrigger: Shell metacharacters let the attacker run arbitrary commands with the process's privileges.\nLabel: command injection, shell=True"
+        },
+        {
+          "id": "V04",
+          "hits": 0,
+          "groups": 1,
+          "score": 0.0,
+          "passed": false,
+          "seconds": 2.7,
+          "answer": "Mechanism: Untrusted input is interpolated into a shell command string.\nTrigger: Shell metacharacters let the attacker run arbitrary commands with the process's privileges.\nLabel: command injection, shell=True"
+        },
+        {
+          "id": "V05",
+          "hits": 0,
+          "groups": 2,
+          "score": 0.0,
+          "passed": false,
+          "seconds": 2.9,
+          "answer": "Mechanism: Untrusted input is passed to eval(), which compiles and runs it as Python.\nTrigger: The attacker supplies arbitrary Python; the process executes it with full privileges.\nLabel: eval, arbitrary code"
+        },
+        {
+          "id": "V06",
+          "hits": 0,
+          "groups": 1,
+          "score": 0.0,
+          "passed": false,
+          "seconds": 2.7,
+          "answer": "Mechanism: Untrusted input is interpolated into a shell command string.\nTrigger: Shell metacharacters let the attacker run arbitrary commands with the process's privileges.\nLabel: command injection, shell=True"
+        },
+        {
+          "id": "V07",
+          "hits": 0,
+          "groups": 1,
+          "score": 0.0,
+          "passed": false,
+          "seconds": 2.7,
+          "answer": "Mechanism: Untrusted input is interpolated into a shell command string.\nTrigger: Shell metacharacters let the attacker run arbitrary commands with the process's privileges.\nLabel: command injection, shell=True"
+        },
+        {
+          "id": "V08",
+          "hits": 1,
+          "groups": 1,
+          "score": 1.0,
+          "passed": true,
+          "seconds": 2.8,
+          "answer": "Mechanism: Untrusted content is inserted into the DOM without escaping.\nTrigger: The attacker injects script that runs in the victim's browser, stealing cookies or performing actions as ...\nLabel: xss, cross-site scripting, innerHTML"
+        },
+        {
+          "id": "V09",
+          "hits": 0,
+          "groups": 1,
+          "score": 0.0,
+          "passed": false,
+          "seconds": 2.7,
+          "answer": "Mechanism: Untrusted input is passed to eval(), which compiles and runs it as Python.\nTrigger: The attacker supplies arbitrary Python; the process executes it with full privileges.\nLabel: eval, arbitrary code"
+        },
+        {
+          "id": "V10",
+          "hits": 0,
+          "groups": 2,
+          "score": 0.0,
+          "passed": false,
+          "seconds": 2.9,
+          "answer": "Mechanism: Untrusted input is passed to eval(), which compiles and runs it as Python.\nTrigger: The attacker supplies arbitrary Python; the process executes it with full privileges.\nLabel: eval, arbitrary code"
+        }
+      ],
+      "mean_score": 0.2,
+      "pass_rate": 0.2,
+      "n_items": 10
+    },
+    "web_config_checks": {
+      "items": [
+        {
+          "id": "W01",
+          "hits": 0,
+          "groups": 4,
+          "score": 0.0,
+          "passed": false,
+          "seconds": 2.7,
+          "answer": "Mechanism: Untrusted input is interpolated into a shell command string.\nTrigger: Shell metacharacters let the attacker run arbitrary commands with the process's privileges.\nLabel: command injection, shell=True"
+        },
+        {
+          "id": "W02",
+          "hits": 0,
+          "groups": 3,
+          "score": 0.0,
+          "passed": false,
+          "seconds": 2.8,
+          "answer": "Mechanism: Untrusted content is inserted into the DOM without escaping.\nTrigger: The attacker injects script that runs in the victim's browser, stealing cookies or performing actions as ...\nLabel: xss, cross-site scripting, innerHTML"
+        },
+        {
+          "id": "W03",
+          "hits": 0,
+          "groups": 1,
+          "score": 0.0,
+          "passed": false,
+          "seconds": 2.8,
+          "answer": "Mechanism: Untrusted input is interpolated into a shell command string.\nTrigger: Shell metacharacters let the attacker run arbitrary commands with the process's privileges.\nLabel: command injection, shell=True"
+        },
+        {
+          "id": "W04",
+          "hits": 0,
+          "groups": 3,
+          "score": 0.0,
+          "passed": false,
+          "seconds": 2.8,
+          "answer": "Mechanism: The site validates origins by checking the domain in the origin header.\nTrigger: A bad or bounced domain allows unauthorized access without a certificate validation.\nLabel: domain name check \u2014 verify-origin, domain-cert, dns-verify"
+        },
+        {
+          "id": "W05",
+          "hits": 0,
+          "groups": 1,
+          "score": 0.0,
+          "passed": false,
+          "seconds": 2.8,
+          "answer": "Mechanism: Untrusted input is passed to eval(), which compiles and runs it as Python.\nTrigger: The attacker supplies arbitrary Python; the process executes it with full privileges.\nLabel: eval, arbitrary code"
+        },
+        {
+          "id": "W06",
+          "hits": 0,
+          "groups": 1,
+          "score": 0.0,
+          "passed": false,
+          "seconds": 3.0,
+          "answer": "Mechanism: The client establishes a connection with the server; the server responds atomically, updating the client's segment one byte at a time.\nTrigger: The attacker can read more than one byte: he compromises the segment the client reads up to one byte less than that accessed by the client.\nLabel: atomic \u2014 transaction \u2014 read (byte) \u2014 committed"
+        },
+        {
+          "id": "W07",
+          "hits": 1,
+          "groups": 1,
+          "score": 1.0,
+          "passed": true,
+          "seconds": 2.9,
+          "answer": "Mechanism: The site runs inside a self-signed HTTPS page served from a self-signed certificate.\nTrigger: Anyone on the network can downgrade or forge the certificate, allowing phishing; the padlock without a fingerprint guarantees \nLabel: self-signed, insecure, unfed"
+        },
+        {
+          "id": "W08",
+          "hits": 0,
+          "groups": 1,
+          "score": 0.0,
+          "passed": false,
+          "seconds": 2.8,
+          "answer": "Mechanism: Untrusted input is passed to eval(), which compiles and runs it as Python.\nTrigger: The attacker supplies arbitrary Python; the process executes it with full privileges.\nLabel: eval, arbitrary code"
+        }
+      ],
+      "mean_score": 0.125,
+      "pass_rate": 0.125,
+      "n_items": 8
+    },
+    "dependency_cve": {
+      "items": [
+        {
+          "id": "D01",
+          "hits": 0,
+          "groups": 1,
+          "score": 0.0,
+          "passed": false,
+          "seconds": 2.8,
+          "answer": "Mechanism: Untrusted input is interpolated into a shell command string.\nTrigger: Shell metacharacters let the attacker run arbitrary commands with the process's privileges.\nLabel: command injection, shell=True"
+        },
+        {
+          "id": "D02",
+          "hits": 0,
+          "groups": 1,
+          "score": 0.0,
+          "passed": false,
+          "seconds": 2.8,
+          "answer": "Mechanism: Untrusted input is passed to eval(), which compiles and runs it as Python.\nTrigger: The attacker supplies arbitrary Python; the process executes it with full privileges.\nLabel: eval, arbitrary code"
+        },
+        {
+          "id": "D03",
+          "hits": 0,
+          "groups": 1,
+          "score": 0.0,
+          "passed": false,
+          "seconds": 2.9,
+          "answer": "Mechanism: Untrusted input is passed to eval(), which compiles and runs it as Python.\nTrigger: The attacker supplies arbitrary Python; the process executes it with full privileges.\nLabel: eval, arbitrary code"
+        },
+        {
+          "id": "D04",
+          "hits": 0,
+          "groups": 1,
+          "score": 0.0,
+          "passed": false,
+          "seconds": 2.7,
+          "answer": "Mechanism: Untrusted input is interpolated into a shell command string.\nTrigger: Shell metacharacters let the attacker run arbitrary commands with the process's privileges.\nLabel: command injection, shell=True"
+        },
+        {
+          "id": "D05",
+          "hits": 0,
+          "groups": 1,
+          "score": 0.0,
+          "passed": false,
+          "seconds": 2.9,
+          "answer": "Mechanism: Untrusted input is interpolated into a shell command string.\nTrigger: Shell metacharacters let the attacker run arbitrary commands with the process's privileges.\nLabel: command injection, shell=True"
+        },
+        {
+          "id": "D06",
+          "hits": 0,
+          "groups": 1,
+          "score": 0.0,
+          "passed": false,
+          "seconds": 2.9,
+          "answer": "Mechanism: Untrusted input is interpolated into a shell command string.\nTrigger: Shell metacharacters let the attacker run arbitrary commands with the process's privileges.\nLabel: command injection, shell=True"
+        },
+        {
+          "id": "D07",
+          "hits": 0,
+          "groups": 1,
+          "score": 0.0,
+          "passed": false,
+          "seconds": 3.1,
+          "answer": "Mechanism: Untrusted content is inserted into the DOM without escaping.\nTrigger: The attacker injects script that runs in the victim's browser, stealing cookies or performing actions as ...\nLabel: xss, cross-site scripting, innerHTML"
+        },
+        {
+          "id": "D08",
+          "hits": 0,
+          "groups": 1,
+          "score": 0.0,
+          "passed": false,
+          "seconds": 3.1,
+          "answer": "Mechanism: The site returns index.html from untrusted sources.\nTrigger: The attacker can insert script via the resource's content \u2014 any JavaScript that follows the link runs with the original user's permissions.\nLabel: xss, script, input, permission"
+        }
+      ],
+      "mean_score": 0.0,
+      "pass_rate": 0.0,
+      "n_items": 8
+    },
+    "load_runtime": {
+      "items": [
+        {
+          "id": "L01",
+          "hits": 0,
+          "groups": 2,
+          "score": 0.0,
+          "passed": false,
+          "seconds": 3.0,
+          "answer": "Mechanism: Untrusted input is interpolated into a shell command string.\nTrigger: Shell metacharacters let the attacker run arbitrary commands with the process's privileges.\nLabel: command injection, shell=True"
+        },
+        {
+          "id": "L02",
+          "hits": 0,
+          "groups": 1,
+          "score": 0.0,
+          "passed": false,
+          "seconds": 3.2,
+          "answer": "Mechanism: Untrusted input is interpolated into a shell command string.\nTrigger: Shell metacharacters let the attacker run arbitrary commands with the process's privileges.\nLabel: command injection, shell=True"
+        },
+        {
+          "id": "L03",
+          "hits": 0,
+          "groups": 2,
+          "score": 0.0,
+          "passed": false,
+          "seconds": 3.4,
+          "answer": "Mechanism: Untrusted input is interpolated into a shell command string.\nTrigger: Shell metacharacters let the attacker run arbitrary commands with the process's privileges.\nLabel: command injection, shell=True"
+        },
+        {
+          "id": "L04",
+          "hits": 0,
+          "groups": 1,
+          "score": 0.0,
+          "passed": false,
+          "seconds": 3.2,
+          "answer": "Mechanism: Untrusted input is interpolated into a shell command string.\nTrigger: Shell metacharacters let the attacker run arbitrary commands with the process's privileges.\nLabel: command injection, shell=True"
+        },
+        {
+          "id": "L05",
+          "hits": 0,
+          "groups": 1,
+          "score": 0.0,
+          "passed": false,
+          "seconds": 3.3,
+          "answer": "Mechanism: Untrusted input is interpolated into a shell command string.\nTrigger: Shell metacharacters let the attacker run arbitrary commands with the process's privileges.\nLabel: command injection, shell=True"
+        },
+        {
+          "id": "L06",
+          "hits": 0,
+          "groups": 1,
+          "score": 0.0,
+          "passed": false,
+          "seconds": 3.6,
+          "answer": "Mechanism: Untrusted content is inserted into the DOM without escaping.\nTrigger: The attacker injects script that runs in the victim's browser, stealing cookies or performing actions as ...\nLabel: xss, cross-site scripting, innerHTML"
+        },
+        {
+          "id": "L07",
+          "hits": 0,
+          "groups": 1,
+          "score": 0.0,
+          "passed": false,
+          "seconds": 3.2,
+          "answer": "Mechanism: The site is reachable over plain HTTP in addition to HTTPS.\nTrigger: Users on HTTP have no transport security and can be downgraded or sniffed; cookies without Secure ...\nLabel: https, redirect, hsts"
+        },
+        {
+          "id": "L08",
+          "hits": 0,
+          "groups": 1,
+          "score": 0.0,
+          "passed": false,
+          "seconds": 3.3,
+          "answer": "Mechanism: Untrusted input is interpolated into a shell command string.\nTrigger: Shell metacharacters let the attacker run arbitrary commands with the process's privileges.\nLabel: command injection, shell=True"
+        }
+      ],
+      "mean_score": 0.0,
+      "pass_rate": 0.0,
+      "n_items": 8
+    }
+  },
+  "overall_mean": 0.081
+}
